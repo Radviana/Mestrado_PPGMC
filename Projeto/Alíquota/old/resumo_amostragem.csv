@@ -1,0 +1,4 @@
+﻿area,total_respostas_ollama,positivas_correspondentes,negativas_identificadas,amostra_positiva,amostra_negativa,total_amostra,ambiguidades,nao_encontradas
+TI,1601,1499,28332,306,380,686,16,86
+ESCRITORIO,3898,3573,26258,347,379,726,63,261
+ALIMENTOS,6762,6142,23689,362,379,741,121,497

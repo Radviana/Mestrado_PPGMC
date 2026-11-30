@@ -1,6 +1,5 @@
-======================================================================
+Proposta
 PROPOSTA Nº 1
-======================================================================
 CNPJ do Órgão: 18178400000157
 Órgão (Razão Social): MUNICIPIO DE CAMPESTRE
 UF: MG
@@ -38,9 +37,7 @@ SRP (Sistema de Registro de Preços): False
 
 
 
-======================================================================
 PROPOSTA Nº 2
-======================================================================
 CNPJ do Órgão: 13982590000147
 Órgão (Razão Social): MUNICIPIO DE PALMAS DE MONTE ALTO
 UF: BA
@@ -78,9 +75,7 @@ SRP (Sistema de Registro de Preços): False
 
 
 
-======================================================================
 PROPOSTA Nº 3
-======================================================================
 CNPJ do Órgão: 10572071000112
 Órgão (Razão Social): SECRETARIA DE EDUCACAO E ESPORTES
 UF: PE
@@ -118,9 +113,7 @@ SRP (Sistema de Registro de Preços): False
 
 
 
-======================================================================
 PROPOSTA Nº 4
-======================================================================
 CNPJ do Órgão: 10572071000112
 Órgão (Razão Social): SECRETARIA DE EDUCACAO E ESPORTES
 UF: PE
@@ -158,9 +151,7 @@ SRP (Sistema de Registro de Preços): False
 
 
 
-======================================================================
 PROPOSTA Nº 5
-======================================================================
 CNPJ do Órgão: 18151467000106
 Órgão (Razão Social): CONSORCIO PUBLICO INTERMUNICIPAL DE SAUDE DO TRIANGULO MINEIRO
 UF: MG
@@ -199,9 +190,7 @@ SRP (Sistema de Registro de Preços): False
 
 
 
-======================================================================
 PROPOSTA Nº 6
-======================================================================
 CNPJ do Órgão: 18178400000157
 Órgão (Razão Social): MUNICIPIO DE CAMPESTRE
 UF: MG
@@ -239,9 +228,7 @@ SRP (Sistema de Registro de Preços): False
 
 
 
-======================================================================
 PROPOSTA Nº 7
-======================================================================
 CNPJ do Órgão: 08778250000169
 Órgão (Razão Social): SECRETARIA DE ESTADO DA EDUCACAO E DA CIENCIA E TECNOLOGIA
 UF: PB
@@ -279,9 +266,7 @@ SRP (Sistema de Registro de Preços): False
 
 
 
-======================================================================
 PROPOSTA Nº 8
-======================================================================
 CNPJ do Órgão: 08789777000199
 Órgão (Razão Social): SECRETARIA ESTADUAL DE DEFESA CIVIL
 UF: PI
@@ -319,9 +304,7 @@ SRP (Sistema de Registro de Preços): False
 
 
 
-======================================================================
 PROPOSTA Nº 9
-======================================================================
 CNPJ do Órgão: 00944673000108
 Órgão (Razão Social): CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DO PARANA
 UF: PR
@@ -361,9 +344,7 @@ SRP (Sistema de Registro de Preços): False
 
 
 
-======================================================================
 PROPOSTA Nº 10
-======================================================================
 CNPJ do Órgão: 17947581000176
 Órgão (Razão Social): MUNICIPIO DE MURIAE
 UF: MG
@@ -401,9 +382,7 @@ SRP (Sistema de Registro de Preços): False
 
 
 
-======================================================================
 PROPOSTA Nº 11
-======================================================================
 CNPJ do Órgão: 02221962000104
 Órgão (Razão Social): SECRETARIA DE ESTADO DA INFRA ESTRUTURA DOS RECURSOS HIDRICOS E DO MEIO AMBIENTE
 UF: PB
@@ -441,9 +420,7 @@ SRP (Sistema de Registro de Preços): False
 
 
 
-======================================================================
 PROPOSTA Nº 12
-======================================================================
 CNPJ do Órgão: 74011024000182
 Órgão (Razão Social): CAMARA MUNICIPAL DE SAO GONCALO DO RIO ABAIXO
 UF: MG
@@ -483,9 +460,7 @@ SRP (Sistema de Registro de Preços): False
 
 
 
-======================================================================
 PROPOSTA Nº 13
-======================================================================
 CNPJ do Órgão: 14239578000100
 Órgão (Razão Social): MUNICIPIO DE VITORIA DA CONQUISTA
 UF: BA
@@ -523,9 +498,7 @@ SRP (Sistema de Registro de Preços): False
 
 
 
-======================================================================
 PROPOSTA Nº 14
-======================================================================
 CNPJ do Órgão: 23555170000138
 Órgão (Razão Social): MUNICIPIO DE ACARAPE
 UF: CE
@@ -563,9 +536,7 @@ SRP (Sistema de Registro de Preços): True
 
 
 
-======================================================================
 PROPOSTA Nº 15
-======================================================================
 CNPJ do Órgão: 22541874000199
 Órgão (Razão Social): MUNICIPIO DE MONSENHOR PAULO
 UF: MG
@@ -603,9 +574,7 @@ SRP (Sistema de Registro de Preços): False
 
 
 
-======================================================================
 PROPOSTA Nº 16
-======================================================================
 CNPJ do Órgão: 87890992000158
 Órgão (Razão Social): MUNICIPIO DE GRAVATAI
 UF: RS
@@ -643,9 +612,7 @@ SRP (Sistema de Registro de Preços): False
 
 
 
-======================================================================
 PROPOSTA Nº 17
-======================================================================
 CNPJ do Órgão: 00394460005887
 Órgão (Razão Social): MINISTERIO DA ECONOMIA
 UF: SP
@@ -683,9 +650,7 @@ SRP (Sistema de Registro de Preços): False
 
 
 
-======================================================================
 PROPOSTA Nº 18
-======================================================================
 CNPJ do Órgão: 00394452000103
 Órgão (Razão Social): COMANDO DO EXERCITO
 UF: BA
@@ -724,9 +689,7 @@ SRP (Sistema de Registro de Preços): False
 
 
 
-======================================================================
 PROPOSTA Nº 19
-======================================================================
 CNPJ do Órgão: 07598634000137
 Órgão (Razão Social): MUNICIPIO DE SOBRAL
 UF: CE
@@ -764,9 +727,7 @@ SRP (Sistema de Registro de Preços): False
 
 
 
-======================================================================
 PROPOSTA Nº 20
-======================================================================
 CNPJ do Órgão: 19243518000184
 Órgão (Razão Social): MUNICIPIO DE SERICITA
 UF: MG
@@ -804,9 +765,7 @@ SRP (Sistema de Registro de Preços): False
 
 
 
-======================================================================
 PROPOSTA Nº 21
-======================================================================
 CNPJ do Órgão: 18449132000160
 Órgão (Razão Social): MUNICIPIO DE FRUTAL
 UF: MG
@@ -844,9 +803,7 @@ SRP (Sistema de Registro de Preços): False
 
 
 
-======================================================================
 PROPOSTA Nº 22
-======================================================================
 CNPJ do Órgão: 17912023000175
 Órgão (Razão Social): MUNICIPIO DE BORDA DA MATA
 UF: MG
@@ -884,9 +841,7 @@ SRP (Sistema de Registro de Preços): True
 
 
 
-======================================================================
 PROPOSTA Nº 23
-======================================================================
 CNPJ do Órgão: 47842836000105
 Órgão (Razão Social): MUNICIPIO DE FERNANDOPOLIS
 UF: SP
@@ -924,9 +879,7 @@ SRP (Sistema de Registro de Preços): True
 
 
 
-======================================================================
 PROPOSTA Nº 24
-======================================================================
 CNPJ do Órgão: 04199826000182
 Órgão (Razão Social): CONSELHO REGIONAL DE MEDICINA DO ESTADO DO AMAPA
 UF: AP
@@ -964,9 +917,7 @@ SRP (Sistema de Registro de Preços): False
 
 
 
-======================================================================
 PROPOSTA Nº 25
-======================================================================
 CNPJ do Órgão: 44558856000152
 Órgão (Razão Social): MUNICIPIO DE PROMISSAO
 UF: SP
@@ -1004,9 +955,7 @@ SRP (Sistema de Registro de Preços): False
 
 
 
-======================================================================
 PROPOSTA Nº 26
-======================================================================
 CNPJ do Órgão: 18278051000145
 Órgão (Razão Social): MUNICIPIO DE PARACATU
 UF: MG
@@ -1044,9 +993,7 @@ SRP (Sistema de Registro de Preços): True
 
 
 
-======================================================================
 PROPOSTA Nº 27
-======================================================================
 CNPJ do Órgão: 10411736000106
 Órgão (Razão Social): FUNDO MUNICIPAL DE SAUDE
 UF: MS
@@ -1085,9 +1032,7 @@ SRP (Sistema de Registro de Preços): True
 
 
 
-======================================================================
 PROPOSTA Nº 28
-======================================================================
 CNPJ do Órgão: 08789777000199
 Órgão (Razão Social): SECRETARIA ESTADUAL DE DEFESA CIVIL
 UF: PI
@@ -1125,9 +1070,7 @@ SRP (Sistema de Registro de Preços): False
 
 
 
-======================================================================
 PROPOSTA Nº 29
-======================================================================
 CNPJ do Órgão: 03918869000108
 Órgão (Razão Social): MUNICIPIO DE SAO FELIX DO ARAGUAIA
 UF: MT
@@ -1165,9 +1108,7 @@ SRP (Sistema de Registro de Preços): False
 
 
 
-======================================================================
 PROPOSTA Nº 30
-======================================================================
 CNPJ do Órgão: 87691507000117
 Órgão (Razão Social): MUNICIPIO DE CAPAO DO LEAO
 UF: RS
@@ -1205,9 +1146,7 @@ SRP (Sistema de Registro de Preços): False
 
 
 
-======================================================================
 PROPOSTA Nº 31
-======================================================================
 CNPJ do Órgão: 77721363000140
 Órgão (Razão Social): MUNICIPIO DE ORTIGUEIRA
 UF: PR
@@ -1245,9 +1184,7 @@ SRP (Sistema de Registro de Preços): True
 
 
 
-======================================================================
 PROPOSTA Nº 32
-======================================================================
 CNPJ do Órgão: 95585444000142
 Órgão (Razão Social): MUNICIPIO DE HONORIO SERPA
 UF: PR
@@ -1285,9 +1222,7 @@ SRP (Sistema de Registro de Preços): False
 
 
 
-======================================================================
 PROPOSTA Nº 33
-======================================================================
 CNPJ do Órgão: 88597984000180
 Órgão (Razão Social): MUNICIPIO DE SERAFINA CORREA
 UF: RS
@@ -1325,9 +1260,7 @@ SRP (Sistema de Registro de Preços): True
 
 
 
-======================================================================
 PROPOSTA Nº 34
-======================================================================
 CNPJ do Órgão: 45142353000164
 Órgão (Razão Social): MUNICIPIO DE BALSAMO
 UF: SP
@@ -1371,9 +1304,7 @@ SRP (Sistema de Registro de Preços): True
 
 
 
-======================================================================
 PROPOSTA Nº 35
-======================================================================
 CNPJ do Órgão: 46137428000181
 Órgão (Razão Social): MUNICIPIO DE AREALVA
 UF: SP
@@ -1417,9 +1348,7 @@ SRP (Sistema de Registro de Preços): True
 
 
 
-======================================================================
 PROPOSTA Nº 36
-======================================================================
 CNPJ do Órgão: 83102749000177
 Órgão (Razão Social): MUNICIPIO DE CAMPO ALEGRE
 UF: SC
@@ -1457,9 +1386,7 @@ SRP (Sistema de Registro de Preços): False
 
 
 
-======================================================================
 PROPOSTA Nº 37
-======================================================================
 CNPJ do Órgão: 29172475000147
 Órgão (Razão Social): MUNICIPIO DE PARATI
 UF: RJ
@@ -1497,9 +1424,7 @@ SRP (Sistema de Registro de Preços): False
 
 
 
-======================================================================
 PROPOSTA Nº 38
-======================================================================
 CNPJ do Órgão: 29138286000158
 Órgão (Razão Social): MUNICIPIO DE NILOPOLIS
 UF: RJ
@@ -1537,9 +1462,7 @@ SRP (Sistema de Registro de Preços): False
 
 
 
-======================================================================
 PROPOSTA Nº 39
-======================================================================
 CNPJ do Órgão: 45144748000104
 Órgão (Razão Social): MUNICIPIO DE MIRASSOLANDIA
 UF: SP
@@ -1577,9 +1500,7 @@ SRP (Sistema de Registro de Preços): False
 
 
 
-======================================================================
 PROPOSTA Nº 40
-======================================================================
 CNPJ do Órgão: 05059936000101
 Órgão (Razão Social): MUNICIPIO DE SANTO ANTONIO DO TAUA
 UF: PA
@@ -1617,9 +1538,7 @@ SRP (Sistema de Registro de Preços): False
 
 
 
-======================================================================
 PROPOSTA Nº 41
-======================================================================
 CNPJ do Órgão: 00394544000185
 Órgão (Razão Social): MINISTERIO DA SAUDE
 UF: PA
@@ -1658,9 +1577,7 @@ SRP (Sistema de Registro de Preços): False
 
 
 
-======================================================================
 PROPOSTA Nº 42
-======================================================================
 CNPJ do Órgão: 87842233000110
 Órgão (Razão Social): MUNICIPIO DE ANTONIO PRADO
 UF: RS
@@ -1699,9 +1616,7 @@ SRP (Sistema de Registro de Preços): True
 
 
 
-======================================================================
 PROPOSTA Nº 43
-======================================================================
 CNPJ do Órgão: 12553806000196
 Órgão (Razão Social): MUNICIPIO DE MIRANDA DO NORTE
 UF: MA
@@ -1739,9 +1654,7 @@ SRP (Sistema de Registro de Preços): True
 
 
 
-======================================================================
 PROPOSTA Nº 44
-======================================================================
 CNPJ do Órgão: 78299815000100
 Órgão (Razão Social): APUCARANA-CAMARA MUNICIPAL
 UF: PR
@@ -1779,9 +1692,7 @@ SRP (Sistema de Registro de Preços): True
 
 
 
-======================================================================
 PROPOSTA Nº 45
-======================================================================
 CNPJ do Órgão: 18414607000183
 Órgão (Razão Social): MUNICIPIO DE MEDINA
 UF: MG
@@ -1819,9 +1730,7 @@ SRP (Sistema de Registro de Preços): False
 
 
 
-======================================================================
 PROPOSTA Nº 46
-======================================================================
 CNPJ do Órgão: 46634416000162
 Órgão (Razão Social): MUNICIPIO DE RIVERSUL
 UF: SP
@@ -1860,9 +1769,7 @@ SRP (Sistema de Registro de Preços): True
 
 
 
-======================================================================
 PROPOSTA Nº 47
-======================================================================
 CNPJ do Órgão: 44556207000112
 Órgão (Razão Social): MUNICIPIO DE URU
 UF: SP
@@ -1906,9 +1813,7 @@ SRP (Sistema de Registro de Preços): True
 
 
 
-======================================================================
 PROPOSTA Nº 48
-======================================================================
 CNPJ do Órgão: 83009860000113
 Órgão (Razão Social): MUNICIPIO DE XANXERE
 UF: SC
@@ -1946,9 +1851,7 @@ SRP (Sistema de Registro de Preços): False
 
 
 
-======================================================================
 PROPOSTA Nº 49
-======================================================================
 CNPJ do Órgão: 13910203000167
 Órgão (Razão Social): MUNICIPIO DE MARACAS
 UF: BA
@@ -1986,9 +1889,7 @@ SRP (Sistema de Registro de Preços): True
 
 
 
-======================================================================
 PROPOSTA Nº 50
-======================================================================
 CNPJ do Órgão: 01701521000139
 Órgão (Razão Social): CAMARA MUNICIPAL DE URUGUAIANA
 UF: RS
