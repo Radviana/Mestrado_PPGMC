@@ -4,12 +4,7 @@ import random
 import pandas as pd
 from pathlib import Path
 
-
-# ============================================================
-# CONFIGURAÇÕES
-# ============================================================
-
-ARQUIVO_FICHAS =  Path(
+ARQUIVO_FICHAS = Path(
     "Main_TI/Dados 2027/fichas_propostas - 31-05-2027.txt"
 )
 
@@ -26,10 +21,7 @@ SEMENTE = 42
 PASTA_ALIQUOTA = Path(__file__).resolve().parent
 
 
-# ============================================================
-# CÁLCULO DO TAMANHO DA AMOSTRA
-# ============================================================
-
+# Função para calcular o tamanho da amostra com correção para população finita
 def calcular_amostra(populacao):
     """
     Calcula o tamanho da amostra considerando:
@@ -56,10 +48,7 @@ def calcular_amostra(populacao):
     return math.ceil(numerador / denominador)
 
 
-# ============================================================
-# LEITURA E SEPARAÇÃO DAS FICHAS ORIGINAIS
-# ============================================================
-
+# Função para carregar as fichas de propostas do arquivo de texto
 def carregar_fichas(caminho):
     texto = caminho.read_text(encoding="utf-8-sig")
 
@@ -82,10 +71,7 @@ def carregar_fichas(caminho):
     return registros
 
 
-# ============================================================
-# LEITURA E SEPARAÇÃO DAS RESPOSTAS DO OLLAMA
-# ============================================================
-
+# Função para carregar as respostas positivas do Ollama do arquivo de texto
 def carregar_respostas_ollama(caminho):
     texto = caminho.read_text(encoding="utf-8-sig")
 
@@ -108,10 +94,7 @@ def carregar_respostas_ollama(caminho):
     return registros
 
 
-# ============================================================
-# SORTEIO ALEATÓRIO
-# ============================================================
-
+# Função para sortear registros de uma lista e criar um DataFrame com informações adicionais
 def sortear_registros(registros, quantidade, area, nome_arquivo):
     quantidade = min(quantidade, len(registros))
 
@@ -135,10 +118,7 @@ def sortear_registros(registros, quantidade, area, nome_arquivo):
     return pd.DataFrame(dados)
 
 
-# ============================================================
-# EXPORTAÇÃO
-# ============================================================
-
+# Função para exportar o DataFrame da amostra para um arquivo CSV
 def exportar_amostra(df, nome_arquivo):
     caminho_saida = PASTA_ALIQUOTA / nome_arquivo
     df.to_csv(
@@ -148,19 +128,12 @@ def exportar_amostra(df, nome_arquivo):
     )
 
 
-# ============================================================
-# EXECUÇÃO PRINCIPAL
-# ============================================================
-
+# Função principal do script
 def main():
 
     random.seed(SEMENTE)
 
     print("\n========== SORTEIO DAS AMOSTRAS ==========\n")
-
-    # --------------------------------------------------------
-    # 1. FICHAS ORIGINAIS
-    # --------------------------------------------------------
 
     fichas = carregar_fichas(ARQUIVO_FICHAS)
 
@@ -183,10 +156,6 @@ def main():
     print(f"População: {total_fichas}")
     print(f"Amostra sorteada: {len(df_fichas)}\n")
 
-    # --------------------------------------------------------
-    # 2. RESPOSTAS POSITIVAS DO OLLAMA
-    # --------------------------------------------------------
-
     respostas_por_area = {}
 
     for area, caminho in ARQUIVOS_OLLAMA.items():
@@ -207,10 +176,6 @@ def main():
     print("RESPOSTAS POSITIVAS DO OLLAMA")
     print(f"População total: {total_respostas}")
     print(f"Amostra total: {tamanho_amostra_total}\n")
-
-    # --------------------------------------------------------
-    # 3. DISTRIBUIÇÃO PROPORCIONAL ENTRE AS ÁREAS
-    # --------------------------------------------------------
 
     distribuicao = {}
 
@@ -238,10 +203,6 @@ def main():
 
     for area in areas_ordenadas[:restantes]:
         quantidades[area] += 1
-
-    # --------------------------------------------------------
-    # 4. SORTEIO E EXPORTAÇÃO POR ÁREA
-    # --------------------------------------------------------
 
     for area, respostas in respostas_por_area.items():
 
