@@ -23,13 +23,12 @@ PASTA_ALIQUOTA = Path(__file__).resolve().parent
 
 # Função para calcular o tamanho da amostra com correção para população finita
 def calcular_amostra(populacao):
-    """
-    Calcula o tamanho da amostra considerando:
-    - 95% de confiança;
-    - 5% de margem de erro;
-    - proporção de 50%;
-    - correção para população finita.
-    """
+
+    # Calcula o tamanho da amostra considerando:
+    # 95% de confiança;
+    # 5% de margem de erro;
+    # proporção de 50%;
+    # correção para população finita.
 
     if populacao <= 0:
         return 0
